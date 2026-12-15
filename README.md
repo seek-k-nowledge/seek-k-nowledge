@@ -23,6 +23,7 @@ Independent AI/ML learner and researcher (also written Paul E. Harris IV). I lea
 - ✨ Website (Seek Knowledge): https://pauledwardharris4th.com
 - 🌐 Portfolio: https://seek-k-nowledge.github.io
 - 🔬 ORCID: https://orcid.org/0009-0009-3285-4610
+- 🎓 Google Scholar: https://scholar.google.com/citations?user=UKxYTk0AAAAJ
 - 📄 Zenodo (technical report): https://doi.org/10.5281/zenodo.23772387
 - 💼 LinkedIn: https://www.linkedin.com/in/paul-edward-harris-4th-3a689941b
 - 𝕏 X: https://x.com/PaulEHarris4th
